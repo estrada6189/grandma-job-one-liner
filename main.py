@@ -5,8 +5,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Grandma, I watch strangers try to open pickle jars "
-    "and write down exactly where they get stuck and swear."
+    "Grandma, I watch 12 strangers wrestle one pickle jar "
+    "and write down the exact twist where each one starts swearing."
 )
 
 
